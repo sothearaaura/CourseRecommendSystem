@@ -1,0 +1,24 @@
+# Data
+data/raw/*
+!data/raw/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+ml-service/models/*.pkl
+
+# Java
+backend/target/
+*.class
+
+# React
+node_modules/
+frontend/dist/
+
+# Secrets and editor
+.env
+.idea/
+.vscode/
